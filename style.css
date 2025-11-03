@@ -28,3 +28,20 @@ main {
     margin: 20px;
 }
 
+
+.artikujt {
+    border-radius: 12px;
+    max-width: 320px;
+    max-height: 300px;
+}
+
+article {
+    display: inline-block;
+    margin: 10px;
+    text-align: left;
+}
+.artikujt {
+    color:rgb(74, 74, 74);
+    background-color: rgb(190, 210, 210);
+    margin: -8px;
+}
